@@ -30,20 +30,20 @@
   "channels": [
     {
       "name": "YouTube",
-      "handle": "@DrNormann",
-      "url": "https://www.youtube.com/@DrNormann",
+      "handle": "@kosmoben",
+      "url": "https://www.youtube.com/@kosmoben",
       "icon": "yt"
     },
     {
       "name": "TikTok",
-      "handle": "",
-      "url": "",
+      "handle": "@kosmoben",
+      "url": "https://www.tiktok.com/@kosmoben",
       "icon": "tt"
     },
     {
       "name": "Instagram",
-      "handle": "@penofben",
-      "url": "https://www.instagram.com/penofben/",
+      "handle": "@kosmoben",
+      "url": "https://www.instagram.com/kosmoben/",
       "icon": "ig"
     },
     {
@@ -77,7 +77,7 @@
           "no": "Videoer på YouTube",
           "en": "Videos on YouTube"
         },
-        "href": "https://www.youtube.com/@DrNormann"
+        "href": "https://www.youtube.com/@kosmoben"
       },
       "title_img": "/brand/fysikk-med-ben.svg"
     },
